@@ -1,4 +1,4 @@
-# Bissing House — public systems status
+# BissingHouse · Public systems status
 
 This repository hosts the **read-only, sanitized** Bissing House / AirBandB systems dashboard on GitHub Pages.
 
