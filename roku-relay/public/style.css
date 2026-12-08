@@ -1,0 +1,101 @@
+:root{color-scheme:light;--cream:#faf4e8;--ink:#382924;--wine:#612e3d;--gold:#9a783d;--line:#dacbb5}*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,sans-serif;-webkit-tap-highlight-color:transparent}main{max-width:430px;margin:auto;padding:24px 24px max(24px,env(safe-area-inset-bottom))}header{text-align:center}.eyebrow{font-size:12px;letter-spacing:.28em;font-weight:650;margin:0 0 10px}.ornament{color:var(--gold);font-size:15px;display:flex;gap:16px;align-items:center;justify-content:center}.ornament:before,.ornament:after{content:'';width:70px;height:1px;background:var(--line)}h1{font-family:Georgia,serif;font-size:40px;font-weight:400;margin:8px 0}.subtitle{font-size:13px;margin:0 0 20px;color:#746158}.connection{text-align:center;font-size:12px;font-weight:600;background:#eee4d5;border:1px solid var(--line);border-radius:30px;padding:9px 12px;margin:0 auto 20px;max-width:310px}.connection.ready:before{content:'✓ ';font-weight:800}.remote{border:1px solid var(--line);border-radius:28px;padding:15px 20px 20px;background:#fffaf2;box-shadow:0 8px 24px #38292408}button{font:inherit;touch-action:manipulation;cursor:pointer;border:1px solid var(--line);border-radius:16px;color:var(--ink);background:var(--cream);min-width:54px;min-height:54px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:3px;transition:background .1s,transform .1s}button:active,button.pressed{transform:scale(.96);background:#e8d9c5}button:focus-visible{outline:3px solid #216fbd;outline-offset:3px}button:disabled{cursor:default;opacity:.42}small{font-size:10px;font-weight:550}svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}.top{display:flex;justify-content:space-between}.top button{width:75px;min-height:58px;border-color:transparent;background:transparent}.top span{font-size:29px;line-height:26px}.dpad{width:240px;height:240px;margin:6px auto 16px;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(3,1fr);gap:4px;padding:7px;border:1px solid var(--line);border-radius:50%;background:#eee4d5}.dpad button{border:0;border-radius:18px;font-family:Georgia,serif;font-size:35px;background:transparent;line-height:1}.dpad button:active{background:#e1cfb5}.up{grid-area:1/2}.left{grid-area:2/1}.right{grid-area:2/3}.down{grid-area:3/2}.dpad .select{grid-area:2/2;background:var(--wine);color:#fff7e8;border-radius:50%;font:600 19px system-ui;box-shadow:0 3px 9px #612e3d22}.row{display:flex;gap:12px;justify-content:space-between}.secondary{justify-content:space-between;margin:0 7px 18px}.secondary button{border:0;background:transparent;min-width:65px}.secondary span{font-size:25px}.playback{border-top:1px solid var(--line);padding-top:18px}.playback button{flex:1;min-height:66px}.playback span{font-size:22px;font-family:Arial,sans-serif}.playback .play{background:#eee4d5}.tv{padding-top:15px}.tv button{flex:1}.tv[hidden]{display:none}#feedback{min-height:20px;text-align:center;font-size:12px;margin:12px 0 0}.retry{margin:4px auto 15px;min-height:44px;padding:8px 20px;font-size:13px}footer{text-align:center;color:#756359;font-size:11px;line-height:1.6;margin-top:7px}footer p{margin:6px 0}.footer-rule{display:block;color:var(--gold);margin-top:15px}footer p:last-child{font-family:Georgia,serif;font-style:italic;font-size:14px}[hidden]{display:none!important}@media(max-width:350px){main{padding:18px 14px}.remote{padding:12px}.dpad{width:216px;height:216px}}@media(prefers-reduced-motion:reduce){button{transition:none}}
+
+/* Exact ornament from the live breakfast menu; decorative only. */
+.menu-scrollwork{color:#4c3146;width:100%;max-width:320px;margin:10px auto;pointer-events:none}.menu-scrollwork svg{display:block;width:100%;height:32px;fill:none;stroke:currentColor;stroke-width:1.2}.footer-scrollwork{max-width:270px;margin:16px auto 8px}
+
+.app-shortcuts{margin:24px 0 8px}.apps-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}.apps-heading h2{font:normal 21px Georgia,serif;margin:0}.apps-heading button{min-height:44px;min-width:88px;font-size:12px;padding:8px 12px;color:var(--wine)}.apps-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.apps-grid button{min-width:0;min-height:62px;padding:10px 6px;font-size:12px;font-weight:650;overflow-wrap:anywhere;background:#fffaf2}.apps-grid button:first-child{border-color:var(--wine)}#apps-message{font-size:12px;line-height:1.5;color:#746158}#app-picker{margin-top:12px;border:1px solid var(--line);border-radius:16px;padding:14px;background:#fffaf2}#app-picker p{font-size:12px;line-height:1.5;margin:0 0 10px}#app-choices{display:grid;gap:3px}#app-choices label{display:flex;align-items:center;gap:10px;min-height:44px;font-size:13px}#app-choices input{width:20px;height:20px;accent-color:var(--wine)}#apps-done{width:100%;margin-top:12px;min-height:44px;background:var(--wine);color:#fffaf2}
+
+/* Roku-provided channel artwork, kept at its native aspect ratio. */
+.apps-grid button{padding:8px;gap:8px;justify-content:flex-start}.apps-grid .app-icon{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;border-radius:8px;background:#fff}.apps-grid button span{margin:auto 0;font-size:11px;line-height:1.35}.apps-grid button:first-child{border-color:var(--line)}#app-choices .app-icon{width:64px;height:36px;object-fit:contain;border-radius:5px;background:#fff;flex-shrink:0}#app-choices label{min-height:52px}
+
+.arcade-launch{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:20px 0;padding:16px;border:1px solid var(--line);border-radius:18px;background:#fffaf2}.arcade-launch h2{font:normal 21px Georgia,serif;margin:0}.arcade-launch p{font-size:12px;margin:5px 0 0;color:#746158}.arcade-launch button{background:var(--wine);color:white;padding:10px 15px;font-weight:700;white-space:nowrap}
+body.theater-mode{background:#07080e;color:#e7e9f3;overflow:hidden;overscroll-behavior:none;color-scheme:dark}body.theater-mode main{max-width:none;padding:0}body.theater-mode main>*:not(#theater){display:none!important}#theater{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;gap:8px;padding:max(8px,env(safe-area-inset-top)) max(10px,env(safe-area-inset-right)) max(8px,env(safe-area-inset-bottom)) max(10px,env(safe-area-inset-left));background:radial-gradient(ellipse at 50% 48%,#1d2540 0,#090c16 52%,#050609 100%);touch-action:none;user-select:none;overflow:auto}
+#theater button{color:#dce4fa;background:#141827;border:1px solid #39445e;box-shadow:0 3px 12px #0008;touch-action:none;min-width:0;min-height:42px;transition:background .08s,transform .08s}#theater button:active,#theater button.held{background:#485d94;transform:scale(.96);box-shadow:0 0 18px #819bff66}#theater button:focus-visible{outline:2px solid #a9baff} .theater-top{display:flex;justify-content:space-between;align-items:center;gap:12px}.theater-top button{padding:5px 13px;font-size:12px}.theater-title{text-align:center;display:grid;gap:2px}.theater-title strong{font-size:11px;letter-spacing:.18em;color:#a7b6d9}.theater-title span{font-size:13px;font-weight:700}#game-list{display:flex;justify-content:center;gap:6px;flex-wrap:wrap}#game-list button{min-height:34px;padding:4px 12px;font-size:12px;border-radius:8px}#game-list button[aria-pressed=true]{border-color:#a1b9ff;color:#fff;background:#273c69}.game-deck{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3.4fr) minmax(0,1fr);gap:12px;align-items:center;flex:1;min-height:0;max-width:1100px;width:100%;margin:auto}.game-stage{position:relative;min-width:0;width:100%;max-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center}.game-hud{display:flex;justify-content:space-between;width:100%;max-width:480px;font:600 11px monospace;color:#bbc8e8;letter-spacing:.08em;padding:0 2px 4px}#game-canvas{display:block;width:100%;max-width:480px;max-height:calc(100dvh - 132px);aspect-ratio:4/3;object-fit:contain;border:1px solid #596b95;border-radius:9px;background:#03050b;box-shadow:0 0 36px #6887dd30,0 0 4px #9cb8ff55}.game-message{position:absolute;inset:18px 0 0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;background:#050710c9;border-radius:9px;text-align:center;padding:8px}.game-message strong{font-size:clamp(14px,3vw,22px)}.game-message small{color:#c0cce5;font-size:11px}.game-message button{padding:6px 20px}.game-side{display:flex;flex-direction:column;align-items:center;gap:8px;color:#9aa8cb;font-size:10px;letter-spacing:.14em}.action-side button{width:70%;max-width:85px;min-height:36px!important;font-size:17px;letter-spacing:0}.action-side #game-fire{width:88%;aspect-ratio:1;max-width:100px;background:#282d55;border-color:#a9baff;border-radius:50%;font-weight:800;font-size:clamp(20px,5vw,36px)}.action-side small{font-size:9px;color:#c6d0ef}#game-help{margin:0;text-align:center;font-size:11px;color:#9aa8cb;min-height:15px}
+@media(orientation:portrait){.game-deck{grid-template-columns:1fr 1fr;grid-template-rows:minmax(0,1fr) auto;gap:14px;align-items:center}.game-stage{grid-area:1/1/2/3}#game-canvas{max-height:48dvh}.game-side{padding:3px}.action-side{display:grid;grid-template-columns:1fr 1fr;gap:8px;justify-items:center}.action-side #game-fire{grid-row:1/3;max-width:90px}.action-side button{width:100%}.game-message{max-width:480px;margin:auto;width:100%}}
+@media(orientation:landscape) and (max-height:420px){#theater{gap:3px}.theater-top button{min-height:30px}.theater-title strong{font-size:9px}#game-list button{min-height:28px;padding:3px 10px}#game-canvas{max-height:calc(100dvh - 105px)}.action-side{gap:3px}.action-side #game-fire{max-width:68px}.action-side button{min-height:30px!important}.game-side>span{display:none}#game-help{font-size:9px}}
+
+/* Browser-safe focus mode: no Fullscreen API or browser security banner. */
+#theater.game-focus #game-list,#theater.game-focus #game-help{display:none}
+#theater.game-focus #arcade-full{background:#273c69;border-color:#a1b9ff}
+@media(orientation:landscape){#theater.game-focus #game-canvas{max-height:calc(100dvh - 65px);max-width: min(100%,calc((100dvh - 65px) * 4 / 3))}.game-focus .game-hud{max-width:min(100%,calc((100dvh - 65px) * 4 / 3))}}
+
+/* Analog thumbstick — independent pointer capture from the fire button. */
+.game-stick{position:relative;isolation:isolate;width:min(100%,165px);aspect-ratio:1;border:1px solid #536487;border-radius:50%;background:radial-gradient(circle,#242b43 0%,#121725 66%,#090c15 100%);box-shadow:inset 0 0 16px #000a,0 5px 20px #0009;touch-action:none;user-select:none;cursor:grab}
+.game-stick:focus-visible{outline:2px solid #a9baff;outline-offset:3px}
+.game-stick.engaged{cursor:grabbing;border-color:#91a6dc}
+.stick-ring{position:absolute;inset:16%;border:1px solid #64749655;border-radius:50%;pointer-events:none}
+.stick-mark{position:absolute;color:#91a1c3;font-size:clamp(8px,1.7vw,15px);line-height:1;pointer-events:none}
+.stick-up{top:5%;left:50%;transform:translateX(-50%)}.stick-down{bottom:5%;left:50%;transform:translateX(-50%)}.stick-left{left:5%;top:50%;transform:translateY(-50%)}.stick-right{right:5%;top:50%;transform:translateY(-50%)}
+#stick-knob{position:absolute;z-index:1;left:50%;top:50%;width:46%;aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);background:radial-gradient(circle at 38% 28%,#6779aa,#354364 50%,#1b2339 100%);border:1px solid #a4b4de;box-shadow:0 5px 12px #000b,inset 0 0 0 4px #151c2d55;pointer-events:none;transition:transform .1s ease-out}
+.game-stick.engaged #stick-knob{transition:none;box-shadow:0 4px 16px #000b,0 0 14px #829cff55}
+@media(orientation:portrait){.game-stick{width:min(100%,130px)}}
+@media(orientation:landscape) and (max-height:420px){.game-stick{max-width:120px}}
+
+/* Room arcade: matching the Victorian Roku remote. */
+.arcade-launch{display:block;margin:20px 0 18px;padding:16px;border:1px solid var(--line);border-radius:28px;background:#fffaf2;box-shadow:0 8px 24px #38292408;color:var(--ink)}
+.arcade-heading{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px}
+.arcade-kicker{font-size:9px;letter-spacing:.18em;font-weight:650;color:#746158}
+.arcade-launch h2{font:normal 25px Georgia,serif;margin:3px 0;color:var(--ink)}
+.arcade-launch p{margin:5px 0 0;font-size:12px;color:#746158;line-height:1.45}
+.arcade-launch #arcade-open{background:var(--wine);color:#fff7e8;border:1px solid var(--wine);min-height:48px;padding:10px 13px;font-size:12px;font-weight:700;white-space:nowrap;border-radius:16px;box-shadow:0 3px 9px #612e3d22}
+.arcade-library{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.arcade-launch .arcade-tile{min-width:0;min-height:62px;display:flex;flex-direction:row;align-items:center;justify-content:flex-start;gap:7px;padding:8px;border:1px solid var(--line);border-radius:16px;background:var(--cream);color:var(--ink);text-align:left;white-space:normal;box-shadow:none}
+.arcade-launch .arcade-tile:active{background:#e8d9c5}
+.arcade-launch .arcade-tile.featured{grid-column:1/-1;min-height:63px;background:#eee4d5;border:1px solid var(--wine)}
+.tile-icon{flex:0 0 28px;font-size:23px;text-align:center;color:var(--wine)}
+.tile-copy{min-width:0;display:grid;gap:3px;flex:1}
+.tile-copy strong{font-size:12px;line-height:1.15;color:var(--ink)}
+.tile-copy small{font-size:10px;font-weight:550;color:#746158}
+.featured .tile-copy strong{font-size:16px}.featured .tile-copy small{font-size:11px;color:#746158}.tile-arrow{font-size:18px;color:var(--wine)}
+#game-list{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;width:100%;max-width:700px;margin:0 auto}
+#theater #game-list button{min-height:46px;gap:2px;padding:4px 3px;line-height:1.05;border-radius:9px}
+#game-list button span{font-size:18px;color:#e3c993}
+#game-list button strong{font-size:10px;text-align:center;letter-spacing:0}
+#game-list button[data-game=sky]{border-color:#768d8b}
+@media(orientation:landscape) and (max-height:420px){#theater #game-list button{min-height:35px;flex-direction:row;gap:5px}#game-list button span{font-size:15px}#game-list button strong{font-size:10px}#game-canvas{max-height:calc(100dvh - 112px)}}
+
+/* Landscape theater: full viewport playfield above one bottom controller dock. */
+#theater{overflow:hidden;gap:6px;padding:max(5px,env(safe-area-inset-top)) max(8px,env(safe-area-inset-right)) max(5px,env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-left));}
+#theater .game-deck{display:grid;grid-template-columns:minmax(105px,1fr) minmax(150px,1.4fr) minmax(170px,1fr);grid-template-rows:minmax(0,1fr) auto;gap:6px 12px;align-items:center;flex:1;min-height:0;max-width:none;margin:0;}
+#theater .game-stage{grid-area:1/1/2/4;min-height:0;height:100%;max-height:none;display:grid;grid-template-rows:20px minmax(0,1fr);justify-items:center;align-items:stretch;background:radial-gradient(ellipse at center,#10182b 0%,#04060c 72%);border:1px solid #35415d;border-radius:10px;overflow:hidden;}
+#theater .game-hud{max-width:none;width:100%;padding:3px 12px 0;align-self:center;z-index:1;}
+#theater #game-canvas{height:100%;width:100%;min-height:0;max-width:none;max-height:none;aspect-ratio:auto;object-fit:contain;object-position:center;border:0;border-radius:0;background:transparent;box-shadow:none;}
+#theater .game-message{inset:20px 0 0;max-width:none;max-height:none;margin:0;width:auto;z-index:2;}
+#theater .game-side:not(.action-side){grid-area:2/1;justify-self:start;flex-direction:row;align-items:center;gap:8px;padding:0;}
+#theater .game-stick{width:clamp(76px,24dvh,112px);max-width:none;flex-shrink:0;}
+#theater .game-side>span{display:block;font-size:10px;}
+#theater .action-side{grid-area:2/3;justify-self:end;display:flex;flex-direction:row;align-items:center;gap:8px;padding:0;}
+#theater .action-side button{width:48px;min-height:44px!important;max-width:none;flex-shrink:0;aspect-ratio:auto;}
+#theater .action-side #game-fire{order:3;width:clamp(62px,19dvh,88px);aspect-ratio:1;max-width:none;font-size:25px;}
+#theater .theater-top{grid-area:2/2;display:flex;flex-direction:column;gap:5px;justify-content:center;align-items:center;align-self:center;min-width:0;}
+#theater .theater-title{min-width:0;}
+#theater .theater-title strong{font-size:9px;}
+#theater .theater-title span{font-size:12px;}
+#theater .theater-nav{display:flex;gap:5px;justify-content:center;}
+#theater .theater-nav button{min-height:34px;padding:3px 9px;font-size:11px;border-radius:9px;white-space:nowrap;}
+#theater #game-list{flex-shrink:0;max-width:760px;}
+#theater #game-help{display:none;}
+#theater.game-focus #game-list{display:none;}
+#theater #arcade-full[aria-pressed=true]{background:#273c69;border-color:#a1b9ff;}
+#theater:fullscreen{width:100%;height:100%;background:radial-gradient(ellipse at 50% 43%,#1b243c 0%,#080b13 65%,#050609 100%);}
+@media(orientation:portrait){
+ #theater .game-deck{grid-template-columns:1fr 1fr;grid-template-rows:minmax(0,1fr) auto auto;gap:8px;}
+ #theater .game-stage{grid-area:1/1/2/3;}
+ #theater .theater-top{grid-area:2/1/3/3;flex-direction:row;justify-content:space-between;}
+ #theater .game-side:not(.action-side){grid-area:3/1;}
+ #theater .action-side{grid-area:3/2;gap:5px;}
+ #theater .game-side>span{display:none;}
+ #theater .game-stick{width:96px;}
+ #theater .action-side button{width:43px;}
+ #theater .action-side #game-fire{width:68px;}
+ #theater .theater-title strong{display:none;}
+ #theater .theater-nav button{padding:3px 7px;}
+}
+@media(orientation:landscape) and (max-height:340px){
+ #theater .game-stick{width:74px;}
+ #theater .action-side #game-fire{width:58px;}
+ #theater .theater-title strong{display:none;}
+ #theater .theater-nav button{min-height:28px;}
+}
+
+@media(max-width:680px){#game-list{grid-template-columns:repeat(4,minmax(0,1fr))}}
